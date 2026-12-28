@@ -73,7 +73,6 @@ export function BentoGrid() {
       }`}
           >
             <div className="flex items-start justify-between text-xs text-muted">
-              <span className="font-mono">{item.number}</span>
               <span className="uppercase tracking-[0.15em]">
                 {item.category} · {item.year}
               </span>
