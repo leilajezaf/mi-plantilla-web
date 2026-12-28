@@ -6,8 +6,8 @@
   --color-muted: #6E6D6A;
   --color-rule: #D6D4CE;
 
-  --font-serif: "Playfair Display", Georgia, serif;
-  --font-sans: "Inter", system-ui, sans-serif;
+--font-serif: "Plus Jakarta Sans", system-ui, sans-serif;
+--font-sans: "Inter", system-ui, sans-serif;
 }
 
 @layer base {

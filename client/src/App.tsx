@@ -3,6 +3,7 @@ import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
 import { EditorialHero } from './components/sections/EditorialHero';
 import { LedgerList } from './components/sections/LedgerList';
+import { ScrollProgress } from './components/ui/ScrollProgress';
 import { fetchArchive } from './lib/api';
 import { archiveItems as fallbackItems } from './config/site';
 import type { ArchiveItem } from './types/content';
@@ -29,6 +30,7 @@ export function App() {
 
   return (
     <div className="min-h-screen bg-paper text-ink">
+      <ScrollProgress />
       <Navbar />
       <main>
         <EditorialHero />
