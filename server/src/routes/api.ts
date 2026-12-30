@@ -1,4 +1,4 @@
-import { Router } from 'express';
+import { Router, Request, Response } from 'express';
 
 export const apiRouter = Router();
 
@@ -33,4 +33,29 @@ apiRouter.get('/archive', (_req, res) => {
       href: '#',
     },
   ]);
+});
+
+apiRouter.post('/contact', (req: Request, res: Response) => {
+  const { name, email, message } = req.body as {
+    name?: string;
+    email?: string;
+    message?: string;
+  };
+
+  if (!name?.trim() || !email?.trim() || !message?.trim()) {
+    res.status(400).json({ error: 'Completá todos los campos.' });
+    return;
+  }
+
+  if (message.length > 1000) {
+    res.status(400).json({ error: 'El mensaje supera los 1000 caracteres.' });
+    return;
+  }
+
+  console.log('Nuevo contacto recibido:', { name, email, message });
+
+  res.status(200).json({
+    ok: true,
+    msg: 'Mensaje recibido. Te responderemos a la brevedad.',
+  });
 });
