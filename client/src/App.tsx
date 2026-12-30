@@ -2,7 +2,7 @@ import { ScrollProgress } from './components/ui/ScrollProgress';
 import { CustomCursor } from './components/ui/CustomCursor';
 import { Navbar } from './components/layout/Navbar';
 import { EditorialHero } from './components/sections/EditorialHero';
-import { CaseStudySplit } from './components/sections/CaseStudySplit';
+import { EditorialLedger } from './components/sections/EditorialLedger';
 import { ContactCTA } from './components/sections/ContactCTA';
 import { Footer } from './components/layout/Footer';
 
@@ -14,7 +14,7 @@ export default function App() {
       <Navbar />
       <main>
         <EditorialHero />
-        <CaseStudySplit />
+        <EditorialLedger />
         <ContactCTA />
       </main>
       <Footer />
